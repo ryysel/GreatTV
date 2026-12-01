@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <title>GreatTV — Trail</title>
+  <!-- A widescreen G with a mountain ridge and an amber sun. -->
+  <path d="M151 64V60Q151 44 135 44H54Q36 44 36 62V121Q36 139 54 139H135Q151 139 151 123V99H116"
+        fill="none" stroke="#E8FAEE" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M53 119L79 81Q82 77 85 81L98 99L113 81L130 91L100 124H57Q52 124 53 119Z" fill="#70E6AC"/>
+  <circle cx="119" cy="68" r="9" fill="#FFB567"/>
+  <path d="M78 151H110" fill="none" stroke="#70E6AC" stroke-width="6" stroke-linecap="round"/>
+</svg>
