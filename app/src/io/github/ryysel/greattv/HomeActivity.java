@@ -1,7 +1,10 @@
 package io.github.ryysel.greattv;
 
 import android.app.Activity;
+import android.content.BroadcastReceiver;
+import android.content.Context;
 import android.content.Intent;
+import android.content.IntentFilter;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.util.TypedValue;
@@ -16,10 +19,32 @@ import android.widget.TextView;
  */
 public class HomeActivity extends Activity {
     private HomeView home;
+    private BroadcastReceiver unlockReceiver;
     private int prefsVersion = Prefs.version;   // settings changed while we were away: start over
 
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        if (!App.isUnlocked(this)) {
+            // YaOS resolves HOME before user storage (including our preferences) is available.
+            TextView title = new TextView(this);
+            title.setText(R.string.app_name);
+            title.setGravity(Gravity.CENTER);
+            title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 42);
+            title.setTextColor(Color.WHITE);
+            title.setBackgroundColor(Color.rgb(9, 14, 20));
+            setContentView(title);
+            unlockReceiver = new BroadcastReceiver() {
+                @Override public void onReceive(Context context, Intent intent) {
+                    recreate();
+                }
+            };
+            registerReceiver(unlockReceiver, new IntentFilter(Intent.ACTION_USER_UNLOCKED));
+            if (!App.isUnlocked(this)) return;
+            // Unlock raced registration: continue immediately rather than wait for a missed broadcast.
+            unregisterReceiver(unlockReceiver);
+            unlockReceiver = null;
+        }
+        Prefs.init(this);
         Watchdog.install(this);
         if (Watchdog.crashedTooOften(this)) {
             // Don't try to draw again: only show a notice while the main process restores the original home screen.
@@ -42,6 +67,7 @@ public class HomeActivity extends Activity {
 
     @Override protected void onResume() {
         super.onResume();
+        if (unlockReceiver != null) return;
         if (prefsVersion != Prefs.version) {
             prefsVersion = Prefs.version;
             HomeData.get(this).settingsChanged();
@@ -63,16 +89,18 @@ public class HomeActivity extends Activity {
     }
 
     @Override protected void onDestroy() {
+        if (unlockReceiver != null) unregisterReceiver(unlockReceiver);
         if (home != null) home.destroy();
         super.onDestroy();
     }
 
     @Override public void onTrimMemory(int level) {
         super.onTrimMemory(level);
-        if (level >= TRIM_MEMORY_COMPLETE) Recs.get(this).trim();
+        if (home != null && level >= TRIM_MEMORY_COMPLETE) Recs.get(this).trim();
     }
 
     @Override public boolean dispatchKeyEvent(KeyEvent event) {
+        if (unlockReceiver != null) return super.dispatchKeyEvent(event);
         if (RemoteKeys.onKey(this, event)) return true;
         if (home != null && home.onKey(event)) return true;
         return super.dispatchKeyEvent(event);

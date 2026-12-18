@@ -30,6 +30,7 @@ final class Prefs {
     private static Context app;
 
     static void init(Context c) {
+        if (app != null) return;
         app = c.getApplicationContext();
         migrateKeys();   // before anything reads the button choices
         Ui.applyLanguage();   // the language picked on the TV, now that it can be read
