@@ -100,7 +100,7 @@ public class SettingsActivity extends Activity {
 
     void showPreview() {
         preview = new DreamView(this);
-        setContentView(preview);
+        setContentView(preview.content());
         preview.start();
     }
 

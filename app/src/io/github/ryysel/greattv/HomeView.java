@@ -410,6 +410,8 @@ final class HomeView extends ViewGroup implements Choreographer.FrameCallback, H
 
     // MARK: - Lifecycle (called by HomeActivity)
 
+    View content() { return landscape.withPhotoLayer(this); }
+
     void resume() {
         if (running) return;
         running = true;

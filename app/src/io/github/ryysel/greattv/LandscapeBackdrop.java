@@ -9,7 +9,10 @@ import android.graphics.RectF;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemClock;
+import android.util.DisplayMetrics;
 import android.view.View;
+import android.widget.FrameLayout;
+import java.io.File;
 import java.io.IOException;
 import java.io.InputStream;
 import java.util.concurrent.ExecutorService;
@@ -24,6 +27,7 @@ final class LandscapeBackdrop {
     private final Paint paint = new Paint(Paint.FILTER_BITMAP_FLAG);
     private final RectF bounds = new RectF();
     private Bitmap current, previous;
+    private SalutePhotoLayer photoLayer;
     private int requested = -1, generation;
     private long fadeStart;
 
@@ -32,20 +36,41 @@ final class LandscapeBackdrop {
         assets = target.getContext().getAssets();
     }
 
+    View withPhotoLayer(View content) {
+        if (!SalutePhotoLayer.supported()) return content;
+        FrameLayout root = new FrameLayout(content.getContext());
+        photoLayer = new SalutePhotoLayer(target);
+        root.addView(photoLayer);
+        root.addView(content);
+        return root;
+    }
+
     void show(int photo, boolean crossfade) {
         if (photo == requested) return;
         requested = photo;
         int request = ++generation;
+        // HOME and the dream can start before their first layout.
+        DisplayMetrics metrics = target.getResources().getDisplayMetrics();
+        int w = target.getWidth() > 0 ? target.getWidth() : metrics.widthPixels;
+        int h = target.getHeight() > 0 ? target.getHeight() : metrics.heightPixels;
+        int sample = LandscapeGallery.sampleSize(w, h);
+        String path = LandscapeGallery.asset(photo);
         DECODER.execute(() -> {
             Bitmap decoded = null;
-            try (InputStream in = assets.open(LandscapeGallery.asset(photo))) {
-                decoded = BitmapFactory.decodeStream(in);
+            try (InputStream in = assets.open(path)) {
+                BitmapFactory.Options options = new BitmapFactory.Options();
+                options.inSampleSize = sample;
+                decoded = BitmapFactory.decodeStream(in, null, options);
             } catch (IOException e) {
                 AppLog.w("Landscape: " + e.getMessage());
             }
             final Bitmap image = decoded;
+            final File jpeg = photoLayer != null && image != null ? photoLayer.cachePhoto(path) : null;
             main.post(() -> {
-                if (generation != request) return;
+                if (generation != request) {
+                    if (image != null) image.recycle();
+                    return;
+                }
                 if (image == null) {
                     requested = -1;
                     return;
@@ -54,6 +79,7 @@ final class LandscapeBackdrop {
                 current = image;
                 fadeStart = SystemClock.uptimeMillis();
                 target.invalidate();
+                if (photoLayer != null) photoLayer.show(jpeg, previous == null ? 0 : FADE_MS);
             });
         });
     }
@@ -77,6 +103,8 @@ final class LandscapeBackdrop {
                 previous = null;
             }
         }
+        // Crossfade the previews first. Reveal the identical UHD frame only once it is on screen.
+        if (previous == null && photoLayer != null && photoLayer.ready()) return;
         c.drawBitmap(current, null, bounds, paint);
     }
 
@@ -84,6 +112,7 @@ final class LandscapeBackdrop {
         ++generation;
         requested = -1;
         previous = current = null;
+        if (photoLayer != null) photoLayer.show(null, 0);
         target.invalidate();
     }
 }

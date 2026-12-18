@@ -1,55 +1,197 @@
 GreatTV — seasonal photographs
 
-The photographs below are from Wikimedia Commons. The versions in this gallery
-were center-cropped to 16:9, resized to 1920 × 1080 and re-encoded as JPEG.
-Each photograph, including the cropped version, retains its individual license.
-The links below lead to the source file, author information and license terms.
+Source: Wikimedia Commons. Each original was cropped to 16:9, resized to
+3840 × 2160 without upscaling and re-encoded as sRGB JPEG. Each adaptation
+retains its source license. The links below identify the source and terms.
 
-winter-1.jpg — Peyto Lake in winter — Jakub Frys
+winter-1.jpg — Peyto Lake in winter.jpg — Jakub Fryš
 https://commons.wikimedia.org/?curid=78702631
 CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
 
-winter-2.jpg — Wv Mountain Trail Winter Snow Trees — ForestWander, www.ForestWander.com
+winter-2.jpg — Wv-mountain-trail-winter-snow-trees - West Virginia - ForestWander.jpg — http://www.ForestWander.com
 https://commons.wikimedia.org/?curid=21461665
-CC BY-SA 3.0 US: https://creativecommons.org/licenses/by-sa/3.0/us/
+CC BY-SA 3.0 us: https://creativecommons.org/licenses/by-sa/3.0/us/
 
-winter-3.jpg — Winter landscape east of Tövik, Norway — Christoph Strässler
+winter-3.jpg — Sninský kameň (v zime) 046.jpg — Milan Bališin
+https://commons.wikimedia.org/?curid=75981589
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+winter-4.jpg — Морозний ранок над Яремчею.jpg — Vitalii Bashkatov
+https://commons.wikimedia.org/?curid=68903581
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+winter-5.jpg — Lofoten, Norway (Unsplash).jpg — Johannes Groll followhansi
+https://commons.wikimedia.org/?curid=61797653
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+winter-6.jpg — Karlštejn in winter.jpg — Radomír Šalda
+https://commons.wikimedia.org/?curid=112151903
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+winter-7.jpg — Winter landscape east of Tövik, Norway.jpg — Christoph Strässler
 https://commons.wikimedia.org/?curid=146576621
 CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
 
-spring-1.jpg — Fruit blossom orchard above Sørfjorden, Hardanger, Norway — Svein Magne Tunli
-https://commons.wikimedia.org/?curid=192823659
+winter-8.jpg — Рожевий ранок в Ґорґанах.jpg — Vitalii Bashkatov
+https://commons.wikimedia.org/?curid=91792156
 CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
 
-spring-2.jpg — Bluebells in Beech Wood — David Anstiss, Geograph Britain and Ireland
-https://www.geograph.org.uk/photo/2391884
-https://commons.wikimedia.org/?curid=107887417
+winter-9.jpg — Russia. Moscow Region. Winter pine wood, lake Kratovskoe area.JPG — Aleks G
+https://commons.wikimedia.org/?curid=18068840
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+winter-10.jpg — Aurora Borealis (Northern Light) over Svolvær, Lofoten, Norway1.jpg — Christoph Strässler
+https://commons.wikimedia.org/?curid=146576683
 CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
 
-spring-3.jpg — Coreopsis, Wichita Mountains Wildlife Refuge — Elise Smith, U.S. Fish and Wildlife Service
+winter-11.jpg — Dülmen, Kirchspiel, Dernekamp, Bäume -- 2021 -- 9397.jpg — Dietmar Rabich
+https://commons.wikimedia.org/?curid=113591808
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+winter-12.jpg — Crimea, Ai-Petri, low clouds.jpg — Dmytro Balkhovitin
+https://commons.wikimedia.org/?curid=79271455
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+spring-1.jpg — TUFS近く桜道.jpg — Htanaungg
+https://commons.wikimedia.org/?curid=147106234
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+spring-2.jpg — Tuscan landscape with lonely tree.jpg — Eric Kilby
+https://commons.wikimedia.org/?curid=169727683
+CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+
+spring-3.jpg — Coreopsis, Wichita Mountains Wildlife Refuge.jpg — Elise Smith, U.S. Fish and Wildlife Service
 https://commons.wikimedia.org/?curid=25742708
 Public domain (U.S. federal government work).
 
-summer-1.jpg — Zagedan Lakes, Mountain cirque, Caucasus Mountains — © Vyacheslav Argenberg
+spring-4.jpg — Rougemont alps in spring.jpg — Deralpinbergsteiger
+https://commons.wikimedia.org/?curid=121031674
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+spring-5.jpg — Cherry Blossom in El Retiro Park, Madrid, Spain.jpg — Satdeep Gill
+https://commons.wikimedia.org/?curid=101954127
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+spring-6.jpg — Czech Republic - landscape near Koryčany.jpg — Pudelek
+https://commons.wikimedia.org/?curid=119474456
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+spring-7.jpg — Parc Penglais Bluebells 2024.jpg — Kieran Roy Powell
+https://commons.wikimedia.org/?curid=199264947
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+spring-8.jpg — Sunrise in Crete dell'Orcia.jpg — Ciorophotoproject
+https://commons.wikimedia.org/?curid=79752714
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+spring-9.jpg — Chêne, colza, Jura (horizontal).jpg — ZarlokX
+https://commons.wikimedia.org/?curid=164297703
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+spring-10.jpg — Keukenhof 2018 DSC 0059.jpg — Atamari
+https://commons.wikimedia.org/?curid=68352115
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+spring-11.jpg — Snowy Alps in April (40344031875).jpg — salomon10 from Germany
+https://commons.wikimedia.org/?curid=142167932
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+spring-12.jpg — Ste Anne Perspective.jpg — Wikimedia Commons : Hélène Rival
+https://commons.wikimedia.org/?curid=78380142
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+summer-1.jpg — Zagedan Lakes, Mountain cirque, Caucasus Mountains.jpg — © Vyacheslav Argenberg
 https://commons.wikimedia.org/?curid=154986747
 CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
-summer-2.jpg — Summer evening at Lovatnet, Stryn, Norway, 2013 June - 3 — Ximonic (Simo Räsänen)
-https://commons.wikimedia.org/?curid=38498608
+summer-2.jpg — Maldives resort.jpg — john mchugh
+https://commons.wikimedia.org/?curid=145194477
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+summer-3.jpg — Open meadow in front of Church of St. John in Ranui.jpg — mendhak
+https://commons.wikimedia.org/?curid=142518998
+CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+
+summer-4.jpg — Goðafoss July 2014.JPG — Martin Falbisoner
+https://commons.wikimedia.org/?curid=34257258
 CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
 
-summer-3.jpg — View of First Vermillion Lake and Mount Bourgeau 20240821 1 — DXR
+summer-5.jpg — Lavender field at La Seigneurie de l'Île d'Orléans 2.jpg — Wilfredo Rodríguez (Wilfredor)
+https://commons.wikimedia.org/?curid=121126437
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+summer-6.jpg — View to Tafjorden, Fjord, Norway, 2019 July.jpg — Ximonic (Simo Räsänen)
+https://commons.wikimedia.org/?curid=93109577
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+summer-7.jpg — Santorin (GR), Ia -- 2017 -- 2774.jpg — Dietmar Rabich
+https://commons.wikimedia.org/?curid=63245131
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+summer-8.jpg — Wet meadow at Arapaho National Wildlife Refuge (48296456316).jpg — USFWS Mountain Prairie
+https://commons.wikimedia.org/?curid=162963267
+Public domain (U.S. federal government work).
+
+summer-9.jpg — Mastlé Odles Stevia.jpg — Wolfgang Moroder
+https://commons.wikimedia.org/?curid=42724651
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+summer-10.jpg — View of First Vermillion Lake and Mount Bourgeau 20240821 1.jpg — DXR
 https://commons.wikimedia.org/?curid=157172733
 CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
 
-autumn-1.jpg — Fall Foliage Colors Forest Lake — ForestWander, www.ForestWander.com
-https://commons.wikimedia.org/?curid=21227406
-CC BY-SA 3.0 US: https://creativecommons.org/licenses/by-sa/3.0/us/
+summer-11.jpg — Sokolov's Rock, Adygea, Western Caucasus, Гора Соколова, Западный Кавказ, Адыгея.jpg — © Vyacheslav Argenberg
+https://commons.wikimedia.org/?curid=97531530
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
-autumn-2.jpg — Autumn Gold and Maroon — MichaelKirsh
-https://commons.wikimedia.org/?curid=60434489
+summer-12.jpg — Moltbærtinden and Breiflogtinden over Reinevågen in Moskenes, Nordland, Norway, 2022 June.jpg — Ximonic (Simo Räsänen)
+https://commons.wikimedia.org/?curid=119387215
 CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
 
-autumn-3.jpg — 20191004-FS-HMNF-CRS-158- Pine Lake Campground — Kate Salm, USDA Forest Service
+autumn-1.jpg — Fall-foliage-colors-forest-lake - West Virginia - ForestWander.jpg — http://www.ForestWander.com
+https://commons.wikimedia.org/?curid=21227406
+CC BY-SA 3.0 us: https://creativecommons.org/licenses/by-sa/3.0/us/
+
+autumn-2.jpg — Meadow in the Smoky Mountains (41665h).jpg — Rhododendrites
+https://commons.wikimedia.org/?curid=176785785
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+autumn-3.jpg — Scenic fall colours along Utah Hwy 14 - Duck Lake reflections at 2625 m - (22798159152).jpg — Murray Foubister
+https://commons.wikimedia.org/?curid=51832187
+CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+
+autumn-4.jpg — Bamberg Bruderwald Herbst-20151102-RM-110637.jpg — Ermell (Reinhold Möller)
+https://commons.wikimedia.org/?curid=110919792
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+autumn-5.jpg — Boat with autumny mountains at Digermulen, Hinnøya, Norway, Norway, 2015 September.jpg — Ximonic (Simo Räsänen)
+https://commons.wikimedia.org/?curid=44780276
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+autumn-6.jpg — Japanese Garden, Portland Oregon - Flickr - Sasquatch I.jpg — Sasquatch I
+https://commons.wikimedia.org/?curid=92405818
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+autumn-7.jpg — El 18 2262 Ring - Brøttum.jpg — Kabelleger / David Gubler
+https://commons.wikimedia.org/?curid=106922966
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+autumn-8.jpg — 20191004-FS-HMNF-CRS-158- Pine Lake Campground.jpg — Kate Salm, USDA Forest Service
 https://commons.wikimedia.org/?curid=185495856
 Public domain (U.S. federal government work).
+
+autumn-9.jpg — Hakkoda Mountains, Part II- Foothills - Hakkoda6929.jpg — lumoplank
+https://commons.wikimedia.org/?curid=195927389
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+autumn-10.jpg — Stone lantern and illuminated autumn maple trees by the pond in the Japanese Garden of Hotel New Otani Tokyo.jpg — Syced
+https://commons.wikimedia.org/?curid=204525629
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+autumn-11.jpg — Autumn-mountains - West Virginia - ForestWander.jpg — http://www.ForestWander.com
+https://commons.wikimedia.org/?curid=21150090
+CC BY-SA 3.0 us: https://creativecommons.org/licenses/by-sa/3.0/us/
+
+autumn-12.jpg — Nanzen-ji, Kyoto - Nanzenji7333.jpg — lumoplank
+https://commons.wikimedia.org/?curid=195931288
+CC0: https://creativecommons.org/publicdomain/zero/1.0/

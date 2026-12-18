@@ -61,7 +61,7 @@ public class HomeActivity extends Activity {
         }
         Ui.init(this);
         home = new HomeView(this);
-        setContentView(home);
+        setContentView(home.content());
         getWindow().setBackgroundDrawable(null);
     }
 

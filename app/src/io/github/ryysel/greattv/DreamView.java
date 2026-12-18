@@ -29,6 +29,8 @@ final class DreamView extends View implements HomeData.Listener {
         data = HomeData.get(c);
     }
 
+    View content() { return backdrop.withPhotoLayer(this); }
+
     void start() {
         if (running) return;
         running = true;

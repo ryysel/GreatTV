@@ -18,7 +18,7 @@ public class Screensaver extends DreamService {
         setFullscreen(true);
         setScreenBright(true);
         view = new DreamView(this);
-        setContentView(view);
+        setContentView(view.content());
     }
 
     @Override public void onDreamingStarted() {
